@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\phili\\Gitworks\\Ovning3\\ProjectOvning3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4993C6C-15AC-46EE-9DE1-F41B295BD8DB}|ProjectOvning3\\ProjectOvning3.csproj|c:\\users\\phili\\gitworks\\ovning3\\projectovning3\\projectovning3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4993C6C-15AC-46EE-9DE1-F41B295BD8DB}|ProjectOvning3\\ProjectOvning3.csproj|solutionrelative:projectovning3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\phili\\Gitworks\\Ovning3\\ProjectOvning3\\ProjectOvning3\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectOvning3\\Program.cs",
+              "ToolTip": "C:\\Users\\phili\\Gitworks\\Ovning3\\ProjectOvning3\\ProjectOvning3\\Program.cs",
+              "RelativeToolTip": "ProjectOvning3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:31:18.57Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
